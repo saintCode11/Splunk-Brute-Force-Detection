@@ -30,12 +30,20 @@ Windows Event ID 4625 represents a failed login attempt, while Event ID 4624 rep
 The detection rule identifies source IP addresses responsible for five or more failed authentication attempts within a five-minute time bucket.
 
 ## Investigation Results
+During the investigation, nine simulated Windows authentication events were analyzed using Splunk Enterprise. Seven failed login attempts and two successful login attempts were identified.
 
-[Insert your actual investigation results here.]
+The source IP address 192.168.1.50 was flagged as suspicious after generating six failed login attempts against the administrator account within 74 seconds. This activity exceeded the established detection threshold of five failed login attempts within a five-minute time bucket, indicating a potential brute-force attack.
+
+The source IP address 192.168.1.20 generated only one failed login attempt and did not exceed the detection threshold.
+
+The investigation demonstrated how Splunk can be used to monitor authentication activity, identify suspicious behavior, and detect potential security threats.
 
 ## Screenshots
 
-[Insert screenshots of your Splunk searches, results and dashboard.]
+<img width="1858" height="977" alt="image" src="https://github.com/user-attachments/assets/719d062e-693b-4ddf-a22c-c9663e71a51d" />
+
+<img width="1857" height="965" alt="image" src="https://github.com/user-attachments/assets/1650ad49-1c2e-4680-a80a-855430da4c18" />
+
 
 ## Skills Developed
 
